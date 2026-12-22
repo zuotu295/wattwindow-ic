@@ -1,0 +1,20 @@
+name: Rules and evidence
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: python -m py_compile contracts/main.py
+      - run: node -e "const fs=require('fs'),e=require('./evidence.json'); require('assert').equal(require('crypto').createHash('sha256').update(fs.readFileSync('contracts/main.py')).digest('hex'),e.sha256)"
