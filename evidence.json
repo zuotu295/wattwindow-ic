@@ -1,63 +1,63 @@
 {
   "chain": 61999,
-  "sha256": "b944a202bef0817b76c7ff337e8b3e36e006c9c47d0459e4520741bd9b5371fd",
+  "sha256": "c33a9efdcd88756619f2f1510e33fe60f1c7354f75a0edaa7c271e7861ed9873",
   "accounts": [
-    "0x62a074AaC190516f87fd4BF4774247A81093fb55",
-    "0x79fE7B85eA0158e4E95B982BeaF672f1140d5DE7",
-    "0x5adcfd9e2F7b18107EDc4AD1E926C59CBeF7E3F6",
-    "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27"
+    "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
+    "0xABeC171131496cb7fAa8e05eF3D6bF71A0612680",
+    "0x5D0Fcf857c69c4b92218c615939831f805AbD918",
+    "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa"
   ],
   "transactions": {
     "deploy": {
-      "hash": "0x37ea82248c8260e20a64bb1f173cb74790687b21c2ae31acb17b871ed60a13ee",
+      "hash": "0x7de124eaf43c82289d7c1b67539cf5adfe4eaa141e945760a775e3f41ce05552",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x62a074AaC190516f87fd4BF4774247A81093fb55",
+      "from": "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
       },
       "method": "deploy",
       "args": [],
       "observations": []
     },
     "index": {
-      "hash": "0xb70a87097a659bad86fbf691817ca78ae93d071fe2a73d9989a328c231c675c3",
+      "hash": "0x4c3e7ce386f49edaf74e43cd9a107ece94dddf114e3f46b1a398316d11418e1b",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x62a074AaC190516f87fd4BF4774247A81093fb55",
+      "from": "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "disagree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "disagree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       },
       "method": "index_day",
       "args": [
         "2024-06-02"
       ],
       "observations": [
-        "[1585, 722, 896, 513, 491, 411, 97, 0, 156, 77, -10, -401, -1593, -1958, -898, -127, 1395, 6723, 9499, 10693, 10901, 9916, 9826, 8458]"
+        "[[1585, 722, 896, 513, 491, 411, 97, 0, 156, 77, -10, -401, -1593, -1958, -898, -127, 1395, 6723, 9499, 10693, 10901, 9916, 9826, 8458], [1585, 722, 896, 513, 491, 411, 97, 0, 156, 77, -10, -401, -1593, -1958, -898, -127, 1395, 6723, 9499, 10693, 10901, 9916, 9826, 8458]]"
       ]
     },
     "negative": {
-      "hash": "0x71b53f265ed6233e62202eaf464697616a029a06b40bda7972abc40af41c1987",
+      "hash": "0x6a3d5b63ffba7eaf83844f17b68dda101dd2c6a7e637406a878794605e7f98cd",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x62a074AaC190516f87fd4BF4774247A81093fb55",
+      "from": "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
         "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
       },
       "method": "book",
       "args": [
@@ -71,17 +71,17 @@
       "observations": []
     },
     "contention": {
-      "hash": "0xe58e16829f88f9aff7c684a6e5cdbd0eda13650e9065cf7bb6c0ca936d84a730",
+      "hash": "0xa77fb3a72650189ea964ac253eebc1c451a6129c9af79aac7df02db88ed554b7",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x79fE7B85eA0158e4E95B982BeaF672f1140d5DE7",
+      "from": "0xABeC171131496cb7fAa8e05eF3D6bF71A0612680",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
       },
       "method": "book",
       "args": [
@@ -95,17 +95,17 @@
       "observations": []
     },
     "expensive": {
-      "hash": "0xa26ee938e2be6dc95b1a035d0f514b9860408b0d595f6c559db08fd00ba97d1d",
+      "hash": "0x03487dce1fea739296474b0102acb2ba5670d5653194d82789fe10074e7f46f9",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x5adcfd9e2F7b18107EDc4AD1E926C59CBeF7E3F6",
+      "from": "0x5D0Fcf857c69c4b92218c615939831f805AbD918",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
         "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
       },
       "method": "book",
       "args": [
@@ -119,17 +119,17 @@
       "observations": []
     },
     "stale": {
-      "hash": "0x0fb7ce52d15f161c194dc07ead15fca1a6453809104cbf1cdb120fff23c32990",
+      "hash": "0x2416311a992822fea266424ff5edcc3bd2d01819e11b7b459e39b2cd5a7d6d27",
       "state": "FINALIZED",
       "execution": "ERROR",
-      "from": "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27",
+      "from": "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "error": "Schedule changed",
       "method": "book",
@@ -144,17 +144,17 @@
       "observations": []
     },
     "release": {
-      "hash": "0x0fc2d7e2d72573cccd983625c1a9bdcc4b15ea522e6484f9d93296b9a42f83d2",
+      "hash": "0xbe11f85874c90d666ab697c581218a3760f983326a3e43fc7230589cc85001e2",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x62a074AaC190516f87fd4BF4774247A81093fb55",
+      "from": "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       },
       "method": "release",
       "args": [
@@ -163,16 +163,16 @@
       "observations": []
     },
     "repeat": {
-      "hash": "0xa870123fc3c29b16bcffe2272fa4be7b5ac097f8ec990395d4721d7288f176bf",
+      "hash": "0x5f38d61c5738f33b59544f80801dd55be69a2c9e68db8fe3fa6fffd1b348dd4d",
       "state": "FINALIZED",
       "execution": "ERROR",
-      "from": "0x62a074AaC190516f87fd4BF4774247A81093fb55",
+      "from": "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
         "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       },
       "error": "No active reservation",
@@ -183,17 +183,17 @@
       "observations": []
     },
     "reuse": {
-      "hash": "0xa71a3586a7bac03c04763c8f6f9343a45e9756c9fcd97daa98ae50bf3937f370",
+      "hash": "0x7b7ce034465af98e8a3e31b0436fe0ca37c7ecf0bd930d25336e741e5151ed9a",
       "state": "FINALIZED",
       "execution": "SUCCESS",
-      "from": "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27",
+      "from": "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa",
       "consensus": "MAJORITY_AGREE",
       "votes": {
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
       },
       "method": "book",
       "args": [
@@ -205,6 +205,27 @@
         2
       ],
       "observations": []
+    },
+    "noDisputes": {
+      "hash": "0x2e368119071cc93f37dc3ecf67bcc5ab2dc1979e024de83eba4062104e5d0945",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0xABeC171131496cb7fAa8e05eF3D6bF71A0612680",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      },
+      "error": "No disputed prices",
+      "method": "recheck",
+      "args": [
+        "2024-06-02",
+        3
+      ],
+      "observations": []
     }
   },
   "reads": [
@@ -214,6 +235,11 @@
         "2024-06-02"
       ],
       "value": {
+        "sources": [
+          "https://api.energy-charts.info/price?bzn=DE-LU&start=2024-06-02T00:00Z&end=2024-06-02T23:00Z",
+          "https://www.smard.de/app/chart_data/4169/DE/4169_DE_hour_1716760800000.json",
+          "https://www.smard.de/app/chart_data/4169/DE/4169_DE_hour_1717365600000.json"
+        ],
         "prices": [
           1585,
           722,
@@ -240,7 +266,33 @@
           9826,
           8458
         ],
-        "source": "https://api.energy-charts.info/price?bzn=DE-LU&start=2024-06-02T00:00Z&end=2024-06-02T23:00Z",
+        "direct": [
+          1585,
+          722,
+          896,
+          513,
+          491,
+          411,
+          97,
+          0,
+          156,
+          77,
+          -10,
+          -401,
+          -1593,
+          -1958,
+          -898,
+          -127,
+          1395,
+          6723,
+          9499,
+          10693,
+          10901,
+          9916,
+          9826,
+          8458
+        ],
+        "conflicts": [],
         "slots": [
           "",
           "",
@@ -254,9 +306,9 @@
           "",
           "",
           "",
-          "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27",
-          "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27",
-          "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27",
+          "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa",
+          "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa",
+          "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa",
           "",
           "",
           "",
@@ -267,14 +319,16 @@
           "",
           ""
         ],
-        "revision": 3
+        "revision": 3,
+        "corrections": [],
+        "original_disputes": []
       }
     },
     {
       "method": "ticket",
       "args": [
         "2024-06-02",
-        "0x62a074AaC190516f87fd4BF4774247A81093fb55"
+        "0xad2B23458E7D5eE6f85df9FC7828F65C20d0FBA2"
       ],
       "value": {
         "first": 0,
@@ -291,7 +345,7 @@
       "method": "ticket",
       "args": [
         "2024-06-02",
-        "0x79fE7B85eA0158e4E95B982BeaF672f1140d5DE7"
+        "0xABeC171131496cb7fAa8e05eF3D6bF71A0612680"
       ],
       "value": {
         "first": 12,
@@ -306,7 +360,7 @@
       "method": "ticket",
       "args": [
         "2024-06-02",
-        "0x5adcfd9e2F7b18107EDc4AD1E926C59CBeF7E3F6"
+        "0x5D0Fcf857c69c4b92218c615939831f805AbD918"
       ],
       "value": {
         "first": 18,
@@ -323,7 +377,7 @@
       "method": "ticket",
       "args": [
         "2024-06-02",
-        "0x96455089Bc59ad5892e923eeF0d47fBD838A6e27"
+        "0x89D2b4f5bb33873096133484bC4B42aC909f5dBa"
       ],
       "value": {
         "first": 0,
@@ -337,5 +391,5 @@
       }
     }
   ],
-  "address": "0x4ff80ea3d4862a39B3607C524eaE71e2C75CD870"
+  "address": "0xCf64a2D34DBD437a2190dD2976a14b01FCBd9807"
 }

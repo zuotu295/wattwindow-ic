@@ -1,12 +1,13 @@
 {
   "name": "wattwindow-ic",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "python -m unittest discover -s tests",
     "verify": "node scripts/chain.mjs verify",
-    "accept": "node scripts/chain.mjs accept"
+    "accept": "node scripts/chain.mjs accept",
+    "verify:v1": "node scripts/chain.mjs original"
   },
   "dependencies": {
     "genlayer-js": "2.0.0"

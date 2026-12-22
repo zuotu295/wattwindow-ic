@@ -16,5 +16,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - run: python -m py_compile contracts/main.py
+      - run: node -e "const fs=require('fs'),e=require('./archive/evidence.json'); require('assert').equal(require('crypto').createHash('sha256').update(fs.readFileSync('contracts/original.py')).digest('hex'),e.sha256)"
+      - run: python -m py_compile contracts/*.py
       - run: node -e "const fs=require('fs'),e=require('./evidence.json'); require('assert').equal(require('crypto').createHash('sha256').update(fs.readFileSync('contracts/main.py')).digest('hex'),e.sha256)"

@@ -10,16 +10,20 @@ export function scenario(accounts, send, read) {
   send('release', 0, 'release', [day]);
   send('repeat', 0, 'release', [day], 'No active reservation');
   send('reuse', 3, 'book', [day, 0, 24, 3, 0, 2]);
+  send('noDisputes', 1, 'recheck', [day, 3], 'No disputed prices');
   read('schedule', day);
   for (const actor of accounts) read('ticket', day, actor);
 }
 export function check({ reads, transactions }) {
   const [day, ...tickets] = reads.map((row) => row.value);
-  assert.deepEqual(JSON.parse(transactions.index.observations[0]), day.prices);
+  assert.deepEqual(JSON.parse(transactions.index.observations[0]), [day.prices, day.direct]);
   assert.deepEqual(
     tickets.map((t) => t.state),
     ['RELEASED', 'NO_SPACE', 'OVER_BUDGET', 'RESERVED'],
   );
+  assert.deepEqual(day.prices, day.direct);
+  assert.deepEqual(day.conflicts, []);
+  assert.equal(day.sources.length, 3);
   assert.equal(day.revision, 3);
   assert.equal(tickets[3].hour, tickets[0].hour);
   assert.equal(tickets[3].cost, -4449);

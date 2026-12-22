@@ -4,21 +4,23 @@ import assert from 'node:assert/strict';
 import { abi } from 'genlayer-js';
 import { feeOptions } from '../src/fees.js';
 import { reader, read, signer, verify } from './studionet.mjs';
-import { scenario, check } from './scenario.mjs';
+const legacy = process.argv[2] === 'original';
+const { scenario, check } = await import(legacy ? './original.mjs' : './scenario.mjs');
+const folder = legacy ? 'archive/' : '';
 
-const replay = process.argv[2] === 'verify';
+const replay = legacy || process.argv[2] === 'verify';
 assert(
   replay || (process.argv[2] === 'accept' && !existsSync('evidence.json')),
   'Use verify or move evidence.json before a fresh deployment',
 );
 const checkpoint = process.env.RUN_FILE;
-const source = readFileSync('contracts/main.py', 'utf8');
+const source = readFileSync(legacy ? 'contracts/original.py' : 'contracts/main.py', 'utf8');
 const hash = createHash('sha256').update(source).digest('hex');
-const lint = JSON.parse(readFileSync('LINT.json'));
+const lint = JSON.parse(readFileSync(folder + 'LINT.json'));
 assert(lint.ok && lint.validate.ok && lint.lint.ok);
 assert.equal(Number(await reader.request({ method: 'eth_chainId' })), 61999);
 const report = replay
-  ? JSON.parse(readFileSync('evidence.json'))
+  ? JSON.parse(readFileSync(folder + 'evidence.json'))
   : { chain: 61999, sha256: hash, accounts: [], transactions: {}, reads: [] };
 assert.equal(report.chain, 61999);
 assert.equal(report.sha256, hash);
@@ -128,7 +130,10 @@ for (const row of report.reads) {
   if (replay && row.method === 'schedule' && value.revision > row.value.revision) {
     // Other wallets can still reserve vacant hours.
     assert.deepEqual(value.prices, row.value.prices);
-    assert.equal(value.source, row.value.source);
+    if (legacy) assert.equal(value.source, row.value.source);
+    else
+      for (const field of ['sources', 'direct', 'conflicts', 'corrections', 'original_disputes'])
+        assert.deepEqual(value[field], row.value[field]);
     row.value.slots.forEach((owner, i) => {
       if (owner) assert.equal(value.slots[i], owner);
     });
